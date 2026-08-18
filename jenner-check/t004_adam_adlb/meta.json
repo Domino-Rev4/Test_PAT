@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_adam_adlb",
+  "source_file": "prod/adam/ADLB.sas",
+  "source_blob_sha": "6ed0f977b67a9bcef5b2a3c4530a54cadf57d8d0",
+  "source_commit": "5ccdac37b6e8e3987f9ccedaa511aa34f2845053",
+  "notes": "ADLB.sas merges ADSL with SDTM.LB by USUBJID; mocked SDTM.LB with ALT/AST lab results for 3 subjects."
+}

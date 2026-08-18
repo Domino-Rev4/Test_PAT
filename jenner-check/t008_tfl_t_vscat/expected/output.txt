@@ -1,0 +1,31 @@
+                                         Domino Page ^{thispage} of ^{lastpage}
+                                                        t_vscat
+                                           Categorical Summary of Vital Signs
+                                   Post-Baseline Values Meeting Criteria of Interest
+
+Parameter                                                      Placebo                           Xanomeline Low Dose               Xanomeline High Dose
+  Results                                           Statistic   (N=2)                             (N=2)                             (N=2)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Any result                                                                                                                                                         
+  Patients with post-baseline results               n                 2                                 2                                 2                        
+  Results meeting criteria of interest              n (%) e    1 (50.0) 3                        1 (50.0) 3                        1 (50.0) 2                      
+
+Systolic blood pressure                                                                                                                                            
+  Patients with post-baseline results               n                 2                                 2                                 2                        
+    <90 mmHg                                        n (%) e    0                                 1 (50.0) 1                        0                               
+    >140 mmHg                                       n (%) e    1 (50.0) 1                        0                                 1 (50.0) 1                      
+
+Diastolic blood pressure                                                                                                                                           
+  Patients with post-baseline results               n                 2                                 2                                 2                        
+    <60 mmHg                                        n (%) e    0                                 1 (50.0) 1                        0                               
+    >90 mmHg                                        n (%) e    1 (50.0) 1                        0                                 1 (50.0) 1                      
+
+Heart Rate                                                                                                                                                         
+  Patients with post-baseline results               n                 2                                 2                                 2                        
+    <60 beats/min                                   n (%) e    1 (50.0) 1                        0                                 0                               
+    >100 beats/min                                  n (%) e    0                                 1 (50.0) 1                        0
+
+                              Criteria: SYSBP <90/>140 mmHg, DIABP <60/>90 mmHg, Pulse <60
+                              Percentages are based on subjects with post-baseline results
+                                                      Source: ADVS

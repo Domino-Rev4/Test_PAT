@@ -1,0 +1,9 @@
+                                ADMH (medical history) derived from mock SDTM.MH + ADSL
+
+    usubjid                actarm  sex                       race  age           mhterm            mhdecod
+CDISC01-701  Placebo               F    White                       63  Hypertension     Hypertension
+CDISC01-701  Placebo               F    White                       63  Type 2 Diabetes  Diabetes mellitus
+CDISC01-702  Xanomeline Low Dose   M    White                       71  Hyperlipidemia   Hyperlipidemia
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  Osteoarthritis   Osteoarthritis
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  Hypertension     Hypertension
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_adam_adsl",
+  "source_file": "prod/adam/ADSL.sas",
+  "source_blob_sha": "6d1cac4dec4cbd1b7c93bd060be82b0f1eee6914",
+  "source_commit": "5ccdac37b6e8e3987f9ccedaa511aa34f2845053",
+  "notes": "ADSL.sas copies SDTM.DM straight into ADaM.ADSL; mocked a 12-row SDTM.DM (USUBJID/ACTARM/AGE/SEX/RACE) with the repo's CDISC pilot treatment-arm naming (Placebo/Xanomeline Low/High Dose)."
+}

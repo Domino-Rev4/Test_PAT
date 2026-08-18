@@ -1,0 +1,7 @@
+{
+  "bundle": "t009_tfl_t_ae_rel",
+  "source_file": "prod/tfl/t_ae_rel.sas",
+  "source_blob_sha": "79365df1d06c07b9739ce10ab3e6a2247151ddf3",
+  "source_commit": "5ccdac37b6e8e3987f9ccedaa511aa34f2845053",
+  "notes": "t_ae_rel.sas builds the Treatment Emergent AE by Relationship table via the %ne_freq PROC SQL macro, PROC RANK ordering of SOC/PT by frequency, multi-level PROC TRANSPOSE, and PROC REPORT/ODS PDF with indentation, calling the repo's own tfl_metadata macro; mocked ADSL (6 subjects) and ADAE (9 events across 2 SOCs with AEREL spanning Related/Not Related) and a METADATA.t_ae_rel title/footnote row."
+}

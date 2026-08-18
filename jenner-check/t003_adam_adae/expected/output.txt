@@ -1,0 +1,11 @@
+                            ADAE (adverse events) derived from mock SDTM.AE + SDTM.EX + ADSL
+
+    usubjid                actarm  sex                       race  age    aedecod                       aesoc     aerel  aestdy  visitnum  exdose
+CDISC01-701  Placebo               F    White                       63  Headache   Nervous system disorders    POSSIBLE       5         3      54
+CDISC01-701  Placebo               F    White                       63  Nausea     Gastrointestinal disorders  PROBABLE      20         4      54
+CDISC01-702  Xanomeline Low Dose   M    White                       71  Headache   Nervous system disorders    NONE           8         3      54
+CDISC01-702  Xanomeline Low Dose   M    White                       71  Dizziness  Nervous system disorders    POSSIBLE     170        12      54
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  Nausea     Gastrointestinal disorders  DEFINITE       3         3      54
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  Vomiting   Gastrointestinal disorders  PROBABLE      15         4      54
+CDISC01-704  Placebo               M    White                       59  Fatigue    General disorders           NONE           9         3      54
+

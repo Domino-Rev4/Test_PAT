@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T00:00:00Z",
+  "_captured_run_id": "r_7df0ec20cf184573b16c3e7c22821410",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote tfl.t_pop (7 rows, 6 columns).",
+    "NOTE: ODS PDF: rendering images at 150 DPI."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

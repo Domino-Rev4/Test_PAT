@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_adam_advs",
+  "source_file": "prod/adam/ADVS.sas",
+  "source_blob_sha": "52884f891bd876350c27ead9e660a064490d6a69",
+  "source_commit": "5ccdac37b6e8e3987f9ccedaa511aa34f2845053",
+  "notes": "ADVS.sas merges ADSL with SDTM.VS by USUBJID; mocked SDTM.VS with SYSBP/DIABP/PULSE at baseline (visit 1) and post-baseline (visit 3) for 6 subjects."
+}
