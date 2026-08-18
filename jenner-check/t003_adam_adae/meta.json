@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_adam_adae",
+  "source_file": "prod/adam/ADAE.sas",
+  "source_blob_sha": "7f12fd34e8b4ab4679bc5ac3ef0f35b6df3f2202",
+  "source_commit": "5ccdac37b6e8e3987f9ccedaa511aa34f2845053",
+  "notes": "ADAE.sas merges ADSL+SDTM.AE, buckets AESTDY into VISITNUM (3/4/12), sorts, then merges with SDTM.EX; mocked SDTM.AE (AEDECOD/AESOC/AEREL/AESTDY) and SDTM.EX (VISITNUM) for 4 subjects with events across all three AESTDY bands."
+}

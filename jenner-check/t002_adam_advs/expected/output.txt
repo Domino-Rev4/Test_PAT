@@ -1,0 +1,40 @@
+                                  ADVS (vital signs) derived from mock SDTM.VS + ADSL
+
+    usubjid                actarm  sex                       race  age  vstestcd        vstest  visitnum  vsstresn
+CDISC01-701  Placebo               F    White                       63  SYSBP     Systolic BP          1       128
+CDISC01-701  Placebo               F    White                       63  DIABP     Diastolic BP         1        82
+CDISC01-701  Placebo               F    White                       63  PULSE     Pulse Rate           1        72
+CDISC01-701  Placebo               F    White                       63  SYSBP     Systolic BP          3       145
+CDISC01-701  Placebo               F    White                       63  DIABP     Diastolic BP         3        92
+CDISC01-701  Placebo               F    White                       63  PULSE     Pulse Rate           3        58
+CDISC01-702  Xanomeline Low Dose   M    White                       71  SYSBP     Systolic BP          1       118
+CDISC01-702  Xanomeline Low Dose   M    White                       71  DIABP     Diastolic BP         1        76
+CDISC01-702  Xanomeline Low Dose   M    White                       71  PULSE     Pulse Rate           1        68
+CDISC01-702  Xanomeline Low Dose   M    White                       71  SYSBP     Systolic BP          3       122
+CDISC01-702  Xanomeline Low Dose   M    White                       71  DIABP     Diastolic BP         3        78
+CDISC01-702  Xanomeline Low Dose   M    White                       71  PULSE     Pulse Rate           3        70
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  SYSBP     Systolic BP          1       132
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  DIABP     Diastolic BP         1        84
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  PULSE     Pulse Rate           1        75
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  SYSBP     Systolic BP          3        88
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  DIABP     Diastolic BP         3        55
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  PULSE     Pulse Rate           3       110
+CDISC01-704  Placebo               M    White                       59  SYSBP     Systolic BP          1       121
+CDISC01-704  Placebo               M    White                       59  DIABP     Diastolic BP         1        79
+CDISC01-704  Placebo               M    White                       59  PULSE     Pulse Rate           1        66
+CDISC01-704  Placebo               M    White                       59  SYSBP     Systolic BP          3       119
+CDISC01-704  Placebo               M    White                       59  DIABP     Diastolic BP         3        77
+CDISC01-704  Placebo               M    White                       59  PULSE     Pulse Rate           3        64
+CDISC01-705  Xanomeline Low Dose   F    White                       77  SYSBP     Systolic BP          1       136
+CDISC01-705  Xanomeline Low Dose   F    White                       77  DIABP     Diastolic BP         1        88
+CDISC01-705  Xanomeline Low Dose   F    White                       77  PULSE     Pulse Rate           1        80
+CDISC01-705  Xanomeline Low Dose   F    White                       77  SYSBP     Systolic BP          3       150
+CDISC01-705  Xanomeline Low Dose   F    White                       77  DIABP     Diastolic BP         3        95
+CDISC01-705  Xanomeline Low Dose   F    White                       77  PULSE     Pulse Rate           3        62
+CDISC01-706  Xanomeline High Dose  M    Asian                       55  SYSBP     Systolic BP          1       115
+CDISC01-706  Xanomeline High Dose  M    Asian                       55  DIABP     Diastolic BP         1        74
+CDISC01-706  Xanomeline High Dose  M    Asian                       55  PULSE     Pulse Rate           1        70
+CDISC01-706  Xanomeline High Dose  M    Asian                       55  SYSBP     Systolic BP          3       112
+CDISC01-706  Xanomeline High Dose  M    Asian                       55  DIABP     Diastolic BP         3        70
+CDISC01-706  Xanomeline High Dose  M    Asian                       55  PULSE     Pulse Rate           3        68
+

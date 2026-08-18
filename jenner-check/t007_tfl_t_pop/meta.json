@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_tfl_t_pop",
+  "source_file": "prod/tfl/t_pop.sas",
+  "source_blob_sha": "0777c357556bb4e70d66138a289c95e65c61ff05",
+  "source_commit": "5ccdac37b6e8e3987f9ccedaa511aa34f2845053",
+  "notes": "t_pop.sas builds the Summary of Populations table (age bands x treatment arm) via PROC TEMPLATE/REPORT/ODS PDF, calling the repo's own tfl_metadata macro (share/macros/tfl_metadata.sas, blob 2f2662b1fdf39791ee5d46c1fe4e319919cb5397); mocked ADSL (9 subjects spanning all 6 age bands) and a METADATA.t_pop title/footnote row."
+}

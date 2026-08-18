@@ -1,0 +1,7 @@
+{
+  "bundle": "t008_tfl_t_vscat",
+  "source_file": "prod/tfl/t_vscat.sas",
+  "source_blob_sha": "6f2d5baf3a27b6ba089f25e0543ebc9ba065b63c",
+  "source_commit": "5ccdac37b6e8e3987f9ccedaa511aa34f2845053",
+  "notes": "t_vscat.sas builds the Categorical Summary of Vital Signs table (SYSBP/DIABP/PULSE high/low criteria x treatment arm) via PROC SQL counts, PROC TRANSPOSE, and PROC REPORT/ODS PDF, calling the repo's own tfl_metadata macro; mocked ADVS (6 subjects, post-baseline visit 3, VSTESTCD+VSTEST+VSSTRESN spanning the H/L criteria bands) and a METADATA.t_vscat title/footnote row."
+}

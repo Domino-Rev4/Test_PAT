@@ -1,0 +1,9 @@
+                            ADCM (concomitant medications) derived from mock SDTM.CM + ADSL
+
+    usubjid                actarm  sex                       race  age         cmtrt       cmdecod
+CDISC01-701  Placebo               F    White                       63  Aspirin       Aspirin
+CDISC01-701  Placebo               F    White                       63  Lisinopril    Lisinopril
+CDISC01-702  Xanomeline Low Dose   M    White                       71  Atorvastatin  Atorvastatin
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  Metformin     Metformin
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  Ibuprofen     Ibuprofen
+

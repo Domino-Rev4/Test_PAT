@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_adam_admh",
+  "source_file": "prod/adam/ADMH.sas",
+  "source_blob_sha": "d7741be6fd7c9c006032e95e64d1f3f9759ec618",
+  "source_commit": "5ccdac37b6e8e3987f9ccedaa511aa34f2845053",
+  "notes": "ADMH.sas merges ADSL with SDTM.MH by USUBJID; mocked SDTM.MH with medical history terms for 3 subjects."
+}

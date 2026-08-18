@@ -1,0 +1,10 @@
+                                      ADLB (labs) derived from mock SDTM.LB + ADSL
+
+    usubjid                actarm  sex                       race  age  lbtestcd                      lbtest  lbstresn  lbstresu
+CDISC01-701  Placebo               F    White                       63  ALT       Alanine Aminotransferase          22  U/L
+CDISC01-701  Placebo               F    White                       63  AST       Aspartate Aminotransferase        19  U/L
+CDISC01-702  Xanomeline Low Dose   M    White                       71  ALT       Alanine Aminotransferase          31  U/L
+CDISC01-702  Xanomeline Low Dose   M    White                       71  AST       Aspartate Aminotransferase        27  U/L
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  ALT       Alanine Aminotransferase          45  U/L
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68  AST       Aspartate Aminotransferase        38  U/L
+

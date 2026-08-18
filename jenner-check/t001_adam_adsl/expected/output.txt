@@ -1,0 +1,16 @@
+                                     ADSL (subject-level) derived from mock SDTM.DM
+
+    usubjid                actarm  sex                       race  age
+CDISC01-701  Placebo               F    White                       63
+CDISC01-702  Xanomeline Low Dose   M    White                       71
+CDISC01-703  Xanomeline High Dose  F    Black or African American   68
+CDISC01-704  Placebo               M    White                       59
+CDISC01-705  Xanomeline Low Dose   F    White                       77
+CDISC01-706  Xanomeline High Dose  M    Asian                       55
+CDISC01-707  Placebo               F    White                       82
+CDISC01-708  Xanomeline Low Dose   M    White                       64
+CDISC01-709  Xanomeline High Dose  F    Black or African American   73
+CDISC01-710  Placebo               M    White                       61
+CDISC01-711  Xanomeline Low Dose   F    White                       69
+CDISC01-712  Xanomeline High Dose  M    White                       58
+
